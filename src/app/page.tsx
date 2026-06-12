@@ -199,8 +199,8 @@ export default function LandingPage() {
         {
           id: "1",
           name: "پیراهن تابستانی",
-          price: "۲,۵۰۰,۰۰۰ تومان",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-woman-covering-her-face-with-veil-beach_23-2149460566.jpg",
+          price: "۲.۰۰۰.۰۰۰تومان",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3F27XYpasJuO8sRIOkAbRuUYlMw/uploaded-1781261808251-43zidar4.jpg",
           imageAlt: "Summer dress",
         },
         {
